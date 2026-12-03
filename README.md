@@ -1,2 +1,2 @@
 # shellkit
-script bash para facilitar uso do linux
+scripts bash para facilitar uso do linux
